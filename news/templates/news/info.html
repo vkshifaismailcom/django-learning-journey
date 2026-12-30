@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>welcome to {{ name }}</h1>
+    <h2>location :{{ info.location }}</h2>
+    <h2>total bed {{ info.beds }}</h2>
+    {% if info.emergency %}
+        <h2>emrgency available</h2>
+    {% else %}
+        <h2>unavailable</h2>
+    {% endif %}
+    {% for doc in doctors %}
+        <h2>{{ doc }}</h2>
+    {% endfor %}
+    {% if info.open %}
+        <h2>hospital is open</h2>
+    {% else %}
+        <h2>hospital is closed </h2>
+    {% endif %}
+</body>
+</html>
