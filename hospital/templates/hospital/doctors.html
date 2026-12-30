@@ -1,0 +1,6 @@
+{% extends 'hospital/base.html' %}
+{% block content %}
+{% for doc in doctors %}
+    <p>{{ doc }}</p>
+{% endfor %}
+{% endblock %}

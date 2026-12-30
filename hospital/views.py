@@ -1,5 +1,12 @@
-from django.http import HttpResponse
+from django.shortcuts import render
 def home(request):
-    return HttpResponse("welcome to hospital management")
+    hospitalname="sivk hospital"
+    return render(request,'hospital/home.html',{
+        'name':hospitalname})
 def about(request):
-    return HttpResponse("<h1>about our hospital</h1>")
+    return render(request,'hospital/about.html')
+def doctors(request):
+    doctors=["sivk",'shifa','shif']
+    return render(request,'hospital/doctors.html',{
+        'doctors':doctors
+    })
