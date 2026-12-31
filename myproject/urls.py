@@ -7,6 +7,7 @@ urlpatterns = [
     path("hospital/", include("hospital.urls")),
     path("news/",include("news.urls")),
     path("session/",include("session.urls")),
-    path('authentication/',include('authentication.urls'))
+    path('authentication/',include('authentication.urls')),
+    path('accounts/',include('accounts.urls'))
 
 ]                                         
