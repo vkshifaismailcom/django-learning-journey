@@ -17,7 +17,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    "hospital","news",'session'
+    "hospital","news",'session','authentication'
 ]
 
 
@@ -88,6 +88,7 @@ USE_TZ = True
 
 
 STATIC_URL = 'static/'
+LOGIN_URL='/authentication/login/'
 
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
