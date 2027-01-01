@@ -8,6 +8,7 @@ urlpatterns = [
     path("news/",include("news.urls")),
     path("session/",include("session.urls")),
     path('authentication/',include('authentication.urls')),
-    path('accounts/',include('accounts.urls'))
+    path('accounts/',include('accounts.urls')),
+    path('login/',include('login.urls'))
 
 ]                                         
